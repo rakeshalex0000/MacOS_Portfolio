@@ -8,6 +8,7 @@ import { fileURLToPath } from "url";
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: process.env.VITE_BASE_PATH || "/MacOS_Portfolio",
   plugins: [react(), tailwindcss()],
   resolve : {
     alias: {
@@ -18,4 +19,5 @@ export default defineConfig({
       "#windows": resolve(dirname(fileURLToPath(import.meta.url)),"src/windows"),
     },
   },
+
 });
