@@ -77,48 +77,48 @@ const dockApps = [
 const blogPosts = [
     {
         id: 1,
-        date: "Sep 2, 2025",
+        date: "Feb 28, 2026",
         title:
-            "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
+            "Utility-Based Cache Partitioning: Improving Multi-Core Performance Through Intelligent LLC Allocation",
         image: "/images/blog1.png",
-        link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+        link: "https://dev.to/rakesh_alex_ca78836df15a7/utility-based-cache-partitioning-making-shared-caches-smarter-in-multi-core-systems-f3f",
     },
     {
         id: 2,
         date: "Aug 28, 2025",
-        title: "The Ultimate Guide to Mastering Three.js for 3D Development",
+        title: "Fake News Detection using Logistic Regression",
         image: "/images/blog2.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+        link: "https://dev.to/rakesh_alex_ca78836df15a7/fake-news-detection-using-logistic-regression-a-machine-learning-approach-to-fighting-470j",
     },
     {
         id: 3,
         date: "Aug 15, 2025",
-        title: "The Ultimate Guide to Mastering GSAP Animations",
+        title: "My Journey of Building a macOS-Style Portfolio Website",
         image: "/images/blog3.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+        link: "https://dev.to/rakesh_alex_ca78836df15a7/my-journey-of-building-a-macos-style-portfolio-website-15na",
     },
 ];
 
 const techStack = [
     {
-        category: "Frontend",
-        items: ["React.js", "Next.js", "TypeScript"],
+        category: "Programming Languages",
+        items: ["C++", "JavaScript", "Python", "Java"],
     },
     {
-        category: "Mobile",
-        items: ["React Native", "Expo"],
+        category: "Frontend",
+        items: ["React.js", "JavaScript", "HTML",],
     },
     {
         category: "Styling",
-        items: ["Tailwind CSS", "Sass", "CSS"],
+        items: ["Tailwind CSS", "Bootstrap", "CSS"],
     },
     {
         category: "Backend",
-        items: ["Node.js", "Express", "NestJS", "Hono"],
+        items: ["Node.js", "Express", "Php"],
     },
     {
         category: "Database",
-        items: ["MongoDB", "PostgreSQL"],
+        items: ["MongoDB", "MySQL"],
     },
     {
         category: "Dev Tools",
@@ -132,28 +132,29 @@ const socials = [
         text: "Github",
         icon: "/icons/github.svg",
         bg: "#f4656b",
-        link: "https://github.com/JavaScript-Mastery-Pro",
-    },
-    {
-        id: 2,
-        text: "Platform",
-        icon: "/icons/atom.svg",
-        bg: "#4bcb63",
-        link: "https://jsmastery.com/",
-    },
-    {
-        id: 3,
-        text: "Twitter/X",
-        icon: "/icons/twitter.svg",
-        bg: "#ff866b",
-        link: "https://x.com/jsmasterypro",
+        link: "https://github.com/rakeshalex0000",
     },
     {
         id: 4,
         text: "LinkedIn",
         icon: "/icons/linkedin.svg",
         bg: "#05b6f6",
-        link: "https://www.linkedin.com/company/javascriptmastery/posts/?feedView=all",
+        link: "https://www.linkedin.com/in/rakeshalex21/",
+    },
+    {
+        id: 3,
+        text: "Twitter/X",
+        icon: "/icons/twitter.svg",
+        bg: "#ff866b",
+        link: "https://x.com/Rakesh_Al_0000",
+    },
+    {
+
+        id: 2,
+        text: "Platform",
+        icon: "/icons/atom.svg",
+        bg: "#4bcb63",
+        link: "https://rakeshdevportfolio.com",
     },
 ];
 
@@ -188,19 +189,19 @@ const photosLinks = [
 const gallery = [
     {
         id: 1,
-        img: "/images/gal1.png",
+        img: "/images/scr1.png",
     },
     {
         id: 2,
-        img: "/images/gal2.png",
+        img: "/images/scr2.png",
     },
     {
         id: 3,
-        img: "/images/gal3.png",
+        img: "/images/scr3.png",
     },
     {
         id: 4,
-        img: "/images/gal4.png",
+        img: "/images/scr4.png",
     },
 ];
 
@@ -225,7 +226,7 @@ const WORK_LOCATION = {
         // ▶ Project 1
         {
             id: 5,
-            name: "Nike Ecommerce Website Application",
+            name: "Click Kart",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-5", // icon position inside Finder
@@ -233,30 +234,27 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "Nike Project.txt",
+                    name: "Click Kart.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "The Nike eCommerce website is a sleek and modern platform designed for shopping the latest Nike collections.",
-                        "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
-                        "Think of it like walking into a flagship Nike store—but right from your phone or laptop.",
-                        "It's built with Next.js and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+                        "Click Kart is a modern and responsive e-commerce web application designed to deliver a smooth and user-friendly online shopping experience. The platform allows users to browse products, search for items, add products to the cart, update quantities, and view dynamic pricing in real time. The interface is built with a clean layout and responsive design to ensure seamless usability across devices.The application was developed using React.js for building reusable UI components and managing dynamic rendering, JavaScript (ES6+) for handling application logic and interactivity, and HTML5 & CSS3 for structuring and styling the interface. Tailwind CSS was used to create a responsive and visually appealing design with a utility-first approach. State management was implemented to handle cart updates and product interactions efficiently.Click Kart demonstrates strong frontend fundamentals, including component-based architecture, responsive design principles, event handling, conditional rendering, and real-time state updates. The project reflects practical experience in building real-world web applications with a focus on performance, usability, and clean UI design.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "nike.com",
+                    name: "click.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/fZdTYswuZjU?si=Awjl-pIst9e09_UU",
+                    href: "https://www.youtube.com/watch?v=iik25wqIuFo&list=RDiik25wqIuFo&start_radio=1",
                     position: "top-10 right-20",
                 },
                 {
                     id: 4,
-                    name: "nike.png",
+                    name: "clickKart.png",
                     icon: "/images/image.png",
                     kind: "file",
                     fileType: "img",
@@ -278,7 +276,7 @@ const WORK_LOCATION = {
         // ▶ Project 2
         {
             id: 6,
-            name: "AI Resume Analyzer",
+            name: "Online Billing System",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-52 right-80",
@@ -286,30 +284,30 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "AI Resume Analyzer Project.txt",
+                    name: "Online Billing System.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 right-10",
                     description: [
-                        "AI Resume Analyzer is a smart tool that helps you perfect your resume with instant feedback.",
-                        "Instead of guessing what recruiters want, you get AI-powered insights on keywords, formatting, and overall impact.",
-                        "Think of it like having a career coach—pointing out strengths, fixing weaknesses, and boosting your chances of landing interviews.",
-                        "It's built with Next.js and Tailwind, so it runs fast, looks professional, and works seamlessly on any device.",
+                        "Online Billing System is a smart and efficient platform that simplifies invoice generation and payment tracking for businesses.",
+                        "Instead of managing bills manually, users can create, update, and store invoices digitally with real-time calculations and organized records.",
+                        "Think of it as your digital accountant—automating totals, reducing errors, and keeping financial data structured and easy to access.",
+                        "It's built with React.js, JavaScript, and Tailwind CSS, ensuring a fast, responsive interface that works smoothly across all devices.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "ai-resume-analyzer.com",
+                    name: "onlinebill.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
+                    href: "https://www.youtube.com/watch?v=z2WLO-Akud4",
                     position: "top-20 left-20",
                 },
                 {
                     id: 4,
-                    name: "ai-resume-analyzer.png",
+                    name: "online-bill-sys.png",
                     icon: "/images/image.png",
                     kind: "file",
                     fileType: "img",
@@ -331,7 +329,7 @@ const WORK_LOCATION = {
         // ▶ Project 3
         {
             id: 7,
-            name: "Food Delivery App",
+            name: "Fake News Detection",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-80",
@@ -339,30 +337,30 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "Food Delivery App Project.txt",
+                    name: "Fake news Detection.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-                        "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-                        "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-                        "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+                        "Fake News Detection is an intelligent machine learning system that identifies whether a news article is real or fake based on its content.",
+                        "Instead of manually verifying articles, the model analyzes textual patterns, keywords, and writing styles to make accurate predictions.",
+                        "Think of it as a digital fact-checker—scanning large volumes of news content and helping reduce the spread of misinformation.",
+                        "It's built using Python, Logistic Regression, and TF-IDF vectorization, combining data preprocessing and machine learning to deliver reliable classification results.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "food-delivery-app.com",
+                    name: "link.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+                    href: "https://youtu.be/0Y2PPxrBJt8?si=mwp3hBKFOkk4eHKQ",
                     position: "top-10 right-20",
                 },
                 {
                     id: 4,
-                    name: "food-delivery-app.png",
+                    name: "fake-news-detection.png",
                     icon: "/images/image.png",
                     kind: "file",
                     fileType: "img",
@@ -427,7 +425,7 @@ const ABOUT_LOCATION = {
             subtitle: "Meet the Developer Behind the Code",
             image: "/images/adrian.jpg",
             description: [
-                "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
+                "Hey! I’m Rakesh 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
                 "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
                 "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
                 "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
